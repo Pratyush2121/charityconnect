@@ -138,7 +138,7 @@ function ProblemCard({ problem: p, user }) {
       {/* Image */}
       {p.image ? (
         <div className="relative">
-          <img src={`http://localhost:5000/${p.image}`} alt={p.title} className="w-full h-44 object-cover" />
+          <img src={`https://charityconnect-backend-1.onrender.com/${p.image}`} alt={p.title} className="w-full h-44 object-cover" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
         </div>
       ) : (

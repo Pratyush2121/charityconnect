@@ -140,7 +140,7 @@ export default function AdminPanel() {
                     </div>
                   </div>
                   {p.image && (
-                    <img src={`http://localhost:5000/${p.image}`} alt=""
+                    <img src={`https://charityconnect-backend-1.onrender.com/${p.image}`} alt=""
                       className="w-24 h-24 object-cover rounded-xl border border-gray-600 flex-shrink-0" />
                   )}
                 </div>
@@ -179,7 +179,7 @@ export default function AdminPanel() {
                       <p>🗂️ Category: <span className="text-gray-300 capitalize">{n.category}</span></p>
                     </div>
                     {n.registrationProof && (
-                      <a href={`http://localhost:5000/${n.registrationProof}`} target="_blank" rel="noreferrer"
+                      <a href={`https://charityconnect-backend-1.onrender.com/${n.registrationProof}`} target="_blank" rel="noreferrer"
                         className="inline-flex items-center gap-1.5 mt-3 text-blue-400 text-sm hover:underline font-medium">
                         📄 View Registration Proof
                       </a>

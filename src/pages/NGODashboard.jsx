@@ -19,7 +19,7 @@ export default function NGODashboard() {
     if (user?.status !== 'verified') { setLoading(false); return }
     fetchAll()
 
-    socketRef.current = io('http://localhost:5000', { transports: ['websocket', 'polling'] })
+    socketRef.current = io('https://charityconnect-backend-1.onrender.com', { transports: ['websocket', 'polling'] })
     socketRef.current.emit('join-ngo-room', user._id)
     socketRef.current.on('emergency-alert', (data) => {
       setEmergency(data)
